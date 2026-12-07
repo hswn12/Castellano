@@ -84,7 +84,7 @@ function render(){
 
 // ---- Import
 function csv(t){
-  const d=t.split('\n')[0].includes(';')?';':',',rows=[];let r=[],c='',inq=false;
+  const f=t.split('\n')[0],d=f.includes('|')?'|':f.includes(';')?';':',',rows=[];let r=[],c='',inq=false;
   for(let i=0;i<t.length;i++){const ch=t[i];
     if(inq){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else inq=false}else c+=ch}
     else if(ch=='"')inq=true;

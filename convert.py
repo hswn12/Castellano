@@ -12,6 +12,7 @@ def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) i
 
 ap = argparse.ArgumentParser()
 ap.add_argument('csv'); ap.add_argument('-o', default='data/vocab.json')
+ap.add_argument('--merge', action='store_true', help='fusionne dans le fichier -o existant')
 ap.add_argument('--freq'); ap.add_argument('--tatoeba')
 a = ap.parse_args()
 
@@ -42,7 +43,7 @@ def example(es):
     return '', ''
 
 txt = open(a.csv, encoding='utf-8-sig').read()
-delim = ';' if ';' in txt.split('\n')[0] else ','
+first = txt.split('\n')[0]; delim = '|' if '|' in first else (';' if ';' in first else ',')
 out = []
 for r in csv.DictReader(txt.splitlines(), delimiter=delim):
     es, fr = r.get('es', '').strip(), r.get('fr', '').strip()
@@ -53,5 +54,8 @@ for r in csv.DictReader(txt.splitlines(), delimiter=delim):
     lvl = (r.get('lvl') or (level(rank[k]) if k in rank else 'C1')).upper()
     out.append({'es': es, 'fr': fr, 'pos': r.get('pos', ''), 'g': r.get('g', ''), 'lvl': lvl,
                 'cat': r.get('cat') or 'divers', 'ex': ex, 'exfr': exfr, 'va': r.get('va', '')})
+if a.merge:
+    old = json.load(open(a.o, encoding='utf-8')); seen = {(w['es'], w['pos']) for w in old}
+    out = old + [w for w in out if (w['es'], w['pos']) not in seen]
 json.dump(out, open(a.o, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(out), 'mots écrits dans', a.o)
