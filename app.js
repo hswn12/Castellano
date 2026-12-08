@@ -141,7 +141,7 @@ document.addEventListener('change',e=>{if(e.target.id==='file'&&e.target.files[0
 A.addEventListener('toggle',e=>{if(e.target.matches('details.flt'))fopen=e.target.open},true);
 
 (async()=>{
-  try{base=(await(await fetch('data/vocab.json')).json()).map(fix)}catch{}
+  try{base=(await(await fetch('vocab.json')).json()).map(fix)}catch{}
   user.forEach(fix);flt.cat=flt.cat.filter(c=>all().some(w=>w.cat===c));sv('flt',flt);next();render();
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 })();
