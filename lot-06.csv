@@ -1,0 +1,160 @@
+es|fr|pos|g|lvl|cat|va
+comprar|acheter|verbe||A2|business|
+vender|vendre|verbe||A2|business|
+costar|coûter|verbe||A2|business|
+ganar|gagner|verbe||A2|business|
+perder|perdre|verbe||A2|business|
+necesitar|avoir besoin de|verbe||A2|business|
+reunirse|se réunir|verbe||B1|business|
+dirigir|diriger|verbe||B1|business|
+organizar|organiser|verbe||A2|business|
+planificar|planifier|verbe||B2|business|
+entregar|remettre; livrer|verbe||B1|business|
+cumplir|respecter; accomplir|verbe||B2|business|
+lograr|parvenir à|verbe||B2|business|
+proyecto|projet|nom|el|A2|business|
+objetivo|objectif|nom|el|B1|business|
+resultado|résultat|nom|el|A2|business|
+informe|rapport|nom|el|B2|business|
+gerente|directeur; gérant|nom|el/la|B2|business|
+tienda|magasin|nom|la|A2|business|
+mercado|marché|nom|el|A2|business|
+negocio|affaire; commerce|nom|el|B1|business|
+inscribirse|s'inscrire|verbe||B2|administration|
+presentar|présenter; déposer|verbe||B1|administration|
+pedir|demander; commander|verbe||A2|administration|
+esperar|attendre; espérer|verbe||A2|administration|
+cumplimentar|remplir (un document)|verbe||C1|administration|
+identificación|identification|nom|la|B2|administration|
+carnet|carte; carnet|nom|el|B1|administration|
+estado civil|situation familiale|nom|el|B2|administration|
+soltero|célibataire|adjectif||A2|administration|
+casado|marié|adjectif||A2|administration|
+divorciado|divorcé|adjectif||B1|administration|
+profesión|profession|nom|la|A2|administration|
+nombre|nom; prénom|nom|el|A2|administration|
+apellido|nom de famille|nom|el|A2|administration|
+edad|âge|nom|la|A2|administration|
+sentirse|se sentir|verbe||A2|émotions|
+gustar|plaire|verbe||A2|émotions|
+encantar|enchanter; adorer|verbe||B1|émotions|
+preferir|préférer|verbe||A2|émotions|
+molestar|déranger|verbe||B2|émotions|
+disfrutar|profiter; apprécier|verbe||B1|émotions|
+sonreír|sourire|verbe||B1|émotions|
+preocuparse|s'inquiéter|verbe||B1|émotions|
+enfadarse|se fâcher|verbe||B1|émotions|
+bromear|plaisanter|verbe||C1|émotions|
+broma|blague|nom|la|B1|émotions|
+risa|rire (le rire)|nom|la|B1|émotions|
+llover|pleuvoir|verbe||A2|nature|
+nevar|neiger|verbe||B1|nature|
+soplar|souffler|verbe||B2|nature|
+anochecer|tomber (la nuit)|verbe||B2|nature|
+atardecer|crépuscule|nom|el|B2|nature|
+noche|nuit|nom|la|A2|nature|
+día|jour|nom|el|A2|nature|
+caballo|cheval|nom|el|A2|nature|
+vaca|vache|nom|la|A2|nature|
+oveja|brebis|nom|la|B1|nature|
+pez|poisson (vivant)|nom|el|A2|nature|
+mosca|mouche|nom|la|B1|nature|
+mosquito|moustique|nom|el|B1|nature|
+abeja|abeille|nom|la|B1|nature|
+serpiente|serpent|nom|la|B1|nature|
+lobo|loup|nom|el|B1|nature|
+oso|ours|nom|el|B1|nature|
+zorro|renard|nom|el|B2|nature|
+madroño|arbousier; arbouse|nom|el|C1|nature|
+visitar|visiter|verbe||A2|voyages|
+conocer|connaître; rencontrer|verbe||A2|voyages|
+reservar|réserver|verbe||A2|voyages|
+volar|voler (en avion)|verbe||B1|voyages|
+quedar|rester; convenir d'un rendez-vous|verbe||B1|voyages|
+pasear|se promener|verbe||A2|voyages|
+paseo|promenade|nom|el|A2|voyages|
+ruta|itinéraire; parcours|nom|la|B1|voyages|
+sitio|endroit|nom|el|A2|voyages|
+lugar|lieu|nom|el|A2|voyages|
+vista|vue|nom|la|B1|voyages|
+paisaje|paysage|nom|el|B1|voyages|
+subir|monter|verbe||A2|transport|
+bajar|descendre; baisser|verbe||A2|transport|
+girar|tourner|verbe||B1|transport|
+seguir|suivre; continuer|verbe||A2|transport|
+cruzar|traverser|verbe||B1|transport|
+izquierda|gauche|nom|la|A2|transport|
+derecha|droite|nom|la|A2|transport|
+todo recto|tout droit|adverbe||A2|transport|derecho
+cerca|près|adverbe||A2|transport|
+lejos|loin|adverbe||A2|transport|
+distancia|distance|nom|la|B1|transport|
+velocidad|vitesse|nom|la|B1|transport|
+tarifa|tarif|nom|la|B2|transport|
+conectar|connecter|verbe||B1|technologie|
+funcionar|fonctionner|verbe||B1|technologie|
+usar|utiliser|verbe||A2|technologie|
+cambiar|changer|verbe||A2|technologie|
+abrir|ouvrir|verbe||A2|technologie|
+cerrar|fermer|verbe||A2|technologie|
+buscar|chercher|verbe||A2|technologie|
+encontrar|trouver|verbe||A2|technologie|
+copiar|copier|verbe||B1|technologie|
+pegar|coller; frapper|verbe||B1|technologie|
+compartir|partager|verbe||B1|technologie|
+publicar|publier|verbe||B2|technologie|
+seguidor|abonné; suiveur|nom|el|B2|technologie|
+perfil|profil|nom|el|B2|technologie|
+cortar|couper|verbe||A2|alimentation|
+mezclar|mélanger|verbe||B1|alimentation|
+añadir|ajouter|verbe||B1|alimentation|
+probar|goûter; essayer|verbe||A2|alimentation|
+tener hambre|avoir faim|locution||A2|alimentation|
+tener sed|avoir soif|locution||A2|alimentation|
+hambre|faim|nom|el|A2|alimentation|
+sed|soif|nom|la|A2|alimentation|
+sabor|saveur|nom|el|B1|alimentation|
+dulce|doux; sucré|adjectif||A2|alimentation|
+salado|salé|adjectif||A2|alimentation|
+amargo|amer|adjectif||B2|alimentation|
+picante|piquant; épicé|adjectif||B1|alimentation|
+fresco|frais|adjectif||A2|alimentation|
+crudo|cru|adjectif||B2|alimentation|
+toser|tousser|verbe||B2|santé|
+estornudar|éternuer|verbe||B2|santé|
+respirar|respirer|verbe||B1|santé|
+vomitar|vomir|verbe||B2|santé|
+cuidar|prendre soin de|verbe||B1|santé|
+cuidarse|prendre soin de soi|verbe||B1|santé|
+operar|opérer|verbe||B2|santé|
+operación|opération|nom|la|B2|santé|
+débil|faible|adjectif||B2|santé|
+fuerte|fort|adjectif||A2|santé|
+peso|poids|nom|el|B1|santé|
+adelgazar|maigrir|verbe||B2|santé|
+engordar|grossir|verbe||B2|santé|
+mudarse|déménager|verbe||B2|maison|
+amueblar|meubler|verbe||C1|maison|
+mueble|meuble|nom|el|B1|maison|
+cuarto|pièce; chambre|nom|el|A2|maison|
+pintura|peinture|nom|la|B1|maison|
+pintar|peindre|verbe||B1|maison|
+vaso|verre (à boire)|nom|el|A2|maison|
+taza|tasse|nom|la|A2|maison|
+plato|assiette; plat|nom|el|A2|maison|
+olla|casserole; marmite|nom|la|B2|maison|
+cubiertos|couverts|nom|los|B2|maison|
+fregar|laver (la vaisselle)|verbe||B2|maison|
+elegir|choisir; élire|verbe||B1|société|
+decidir|décider|verbe||A2|société|
+opinar|donner son avis|verbe||B2|société|
+opinión|opinion|nom|la|B1|société|
+discutir|discuter; se disputer|verbe||B2|société|
+acordar|convenir de|verbe||B2|société|
+ayudar|aider|verbe||A2|société|
+respetar|respecter|verbe||B1|société|
+respeto|respect|nom|el|B1|société|
+obligación|obligation|nom|la|B2|société|
+prohibir|interdire|verbe||B2|société|
+permitir|permettre|verbe||B1|société|
+convivencia|vie en commun; cohabitation|nom|la|C1|société|
