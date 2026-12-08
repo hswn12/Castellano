@@ -50,10 +50,10 @@ function exH(){
   if(sess.fin)return h+`<div class="card"><div class="q">Série terminée</div><p>${sess.ok} / ${sess.n} réponses justes.</p><button class="b" data-a="again">Nouvelle série</button></div>`;
   if(!card)return h+'<p class="mut">Aucun mot pour ces filtres.</p>';
   const w=card;
-  h+=`<div class="card"><div class="bar"><i style="width:${100*sess.n/SESS}%"></i></div><small>${esc([w.pos,w.lvl,w.cat].join(' · '))}</small><div class="q">${esc(th?w.fr:(w.g?w.g+' ':'')+w.es)}${th?'':`<button type="button" class="ic" data-a="say" data-t="${esc(w.es)}">🔊</button>`}</div>`;
+  h+=`<div class="card fc" style="--c:${COL[w.cat]||'#14213d'}"><div class="bar"><i style="width:${100*sess.n/SESS}%"></i></div><div class="tags"><span class="tag c">${IC[w.cat]||''} ${esc(w.cat)}</span><span class="tag">${esc(w.lvl)}</span><span class="tag">${esc(w.pos)}</span></div><div class="q">${esc(th?w.fr:(w.g?w.g+' ':'')+w.es)}${th?'':`<button type="button" class="ic" data-a="say" data-t="${esc(w.es)}">🔊</button>`}</div>`;
   if(!res)return h+`<form id="f"><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${th?'En espagnol…':'En français…'}"><button class="b">Valider</button><button type="button" class="b g" data-a="skip">Je ne sais pas</button></form></div>`;
   const ans=th?(w.g?w.g+' ':'')+w.es:w.fr;
-  return h+`<p class="${res.r?'ok':'ko'}"><b>${res.r?'✓ Correct':'✗ Raté'}</b>${res.acc?' — attention aux accents':''}${res.r==2?' — variante américaine ; en castillan : '+esc(w.es):''}</p><p class="q">${esc(ans)}<button class="ic" data-a="say" data-t="${esc(w.es)}">🔊</button></p>${w.va?`<p class="mut">Amérique latine : ${esc(w.va)}</p>`:''}${w.ex?`<p><i>${esc(w.ex)}</i><br><small>${esc(w.exfr)}</small></p>`:''}${res.r||res.done?'':'<button class="b g" data-a="ovr">Compter juste</button>'}<button class="b" data-a="next">Suivant</button></div>`;
+  return h+`<div class="verdict ${res.r?'ok':'ko'}"><b>${res.r?'✓ Correct':'✗ Raté'}</b>${res.acc?' — attention aux accents':''}${res.r==2?' — variante américaine ; en castillan : '+esc(w.es):''}</div><p class="q">${esc(ans)}<button class="ic" data-a="say" data-t="${esc(w.es)}">🔊</button></p>${w.va?`<p class="mut">Amérique latine : ${esc(w.va)}</p>`:''}${w.ex?`<p><i>${esc(w.ex)}</i><br><small>${esc(w.exfr)}</small></p>`:''}${res.r||res.done?'':'<button class="b g" data-a="ovr">Compter juste</button>'}<button class="b" data-a="next">Suivant</button></div>`;
 }
 function listH(){
   const s=norm(q),p=pool().filter(w=>!s||norm(w.es+' '+w.fr).includes(s)).sort((a,b)=>a.es.localeCompare(b.es,'es'));
@@ -70,15 +70,21 @@ function stH(){
 const addH=()=>`<div class="card"><b>Ajouter un mot</b><form id="af"><input name="es" placeholder="Espagnol" required><input name="fr" placeholder="Français" required><input name="pos" placeholder="Nature (nom, verbe…)"><input name="g" placeholder="Genre (el / la)"><input name="lvl" placeholder="Niveau (A2, B1, B2, C1)"><input name="cat" placeholder="Catégorie"><input name="ex" placeholder="Phrase d'exemple"><input name="va" placeholder="Variante Amérique latine"><button class="b">Ajouter</button></form></div>
 <div class="card"><b>Importer (CSV ou JSON)</b><p class="mut">CSV avec en-tête : es,fr,pos,g,lvl,cat,ex,exfr,va (séparateur , ou ;)</p><input type="file" id="file" accept=".csv,.json,.txt"><textarea id="ta" rows="5" placeholder="…ou collez le contenu ici"></textarea><button class="b" data-a="imp">Importer</button><button class="b g" data-a="exp">Mes mots</button><button class="b g" data-a="bk">Sauvegarde complète</button><p id="msg" class="mut">${user.length} mot(s) perso</p></div>
 <div class="card"><button class="b g" data-a="rp">Réinitialiser la progression</button><button class="b g" data-a="ru">Supprimer mes mots</button></div>`;
+const IC={business:'💼',administration:'🗂️',émotions:'💛',nature:'🌿',voyages:'✈️',transport:'🚆',technologie:'💻',alimentation:'🍽️',santé:'🩺',maison:'🏠',société:'🏛️'};
+const COL={business:'#2f5d9e',administration:'#6b5b95',émotions:'#d4577a',nature:'#3f8f5a',voyages:'#d98324',transport:'#2f8fa8',technologie:'#5a6bd6',alimentation:'#c8553d',santé:'#27a38c',maison:'#a8793f',société:'#8a5a9e'};
+function hdr(){
+  const k=i=>new Date(Date.now()-i*DAY).toLocaleDateString('sv');let s=0,i=act[k(0)]?0:1;while(act[k(i)]){s++;i++}
+  return `<header class="top"><div><div class="brand">Español</div><small>${all().length} mots · objectif C1</small></div><div class="stats"><span>🔥 ${s}</span><span>${(act[k(0)]||{n:0}).n} aujourd'hui</span></div></header>`;
+}
 function catH(){
   const cs=[...new Set(all().map(w=>w.cat))].sort();
   const t=cs.map(c=>{const ws=all().filter(w=>w.cat===c),m=ws.filter(w=>(prog[w.id+'|'+mode]||{}).box>=4).length;
-    return `<button class="tile ${flt.cat.includes(c)?'on':''}" data-k="cat" data-v="${esc(c)}"><b>${esc(c)}</b><small>${m}/${ws.length} maîtrisés</small><i style="width:${100*m/ws.length}%"></i></button>`}).join('');
+    return `<button class="tile ${flt.cat.includes(c)?'on':''}" style="--c:${COL[c]||'#14213d'}" data-k="cat" data-v="${esc(c)}"><span class="ico">${IC[c]||'📘'}</span><b>${esc(c)}</b><small>${m}/${ws.length} maîtrisés</small><i style="width:${100*m/ws.length}%"></i></button>`}).join('');
   return `<h2>Thèmes</h2><p class="mut">Touchez un ou plusieurs thèmes, puis lancez la série. Rien de sélectionné = tout le vocabulaire.</p><div class="grid">${t}</div><button class="b" data-view="ex">Travailler${flt.cat.length?' ('+flt.cat.length+')':''}</button>`;
 }
 function render(){
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.view===view));
-  A.innerHTML={ex:exH,cat:catH,voc:vocH,st:stH,add:addH}[view]();
+  A.innerHTML=hdr()+{ex:exH,cat:catH,voc:vocH,st:stH,add:addH}[view]();
   if(!res&&$('#in'))$('#in').focus();
 }
 

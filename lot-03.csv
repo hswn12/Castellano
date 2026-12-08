@@ -1,0 +1,167 @@
+es|fr|pos|g|lvl|cat|va
+auditor|auditeur|nom|el|B2|business|
+balance|bilan|nom|el|B2|business|
+activo|actif|nom|el|C1|business|
+pasivo|passif|nom|el|C1|business|
+fondos propios|fonds propres|nom|los|C1|business|
+rentabilidad|rentabilité|nom|la|C1|business|
+margen|marge|nom|el|B2|business|
+facturación|chiffre d'affaires; facturation|nom|la|C1|business|
+previsión|prévision|nom|la|B2|business|
+inversor|investisseur|nom|el|B2|business|
+patrocinador|sponsor; parrain|nom|el|B2|business|
+adquirir|acquérir|verbe||B2|business|
+desinvertir|désinvestir|verbe||C1|business|
+ofertar|proposer; soumettre une offre|verbe||C1|business|
+pujar|enchérir|verbe||C1|business|
+puja|enchère; offre|nom|la|C1|business|
+contraoferta|contre-offre|nom|la|C1|business|
+plazo de entrega|délai de livraison|nom|el|B2|business|
+cláusula de confidencialidad|clause de confidentialité|nom|la|C1|business|
+arbitraje|arbitrage|nom|el|C1|business|
+litigio|litige|nom|el|C1|business|
+demandar|poursuivre en justice|verbe||B2|business|
+indemnización|indemnisation; indemnité|nom|la|C1|business|
+administrador|administrateur; gérant|nom|el|C1|business|
+liquidación|liquidation|nom|la|C1|business|
+concurso de acreedores|procédure collective|nom|el|C1|business|
+oficina de empleo|agence pour l'emploi|nom|la|B2|administration|
+subvención|subvention|nom|la|C1|administration|
+ayuda|aide|nom|la|A2|administration|
+prestación|prestation; allocation|nom|la|C1|administration|
+seguridad social|sécurité sociale|nom|la|B2|administration|
+dar de alta|inscrire; déclarer (à un régime)|locution||C1|administration|
+dar de baja|radier; désinscrire|locution||C1|administration|
+domiciliar|domicilier (un paiement)|verbe||C1|administration|
+recibo|reçu; quittance|nom|el|B1|administration|
+registro|registre; enregistrement|nom|el|B2|administration|
+impreso|formulaire imprimé|nom|el|B2|administration|
+normativa|réglementation|nom|la|C1|administration|
+vigente|en vigueur|adjectif||C1|administration|
+ansiedad|anxiété|nom|la|B2|émotions|
+estrés|stress|nom|el|B1|émotions|
+ternura|tendresse|nom|la|C1|émotions|
+indignación|indignation|nom|la|C1|émotions|
+decepción|déception|nom|la|B2|émotions|
+decepcionado|déçu|adjectif||B2|émotions|
+sorpresa|surprise|nom|la|A2|émotions|
+miedo|peur|nom|el|A2|émotions|
+asustarse|prendre peur|verbe||B1|émotions|
+emocionante|passionnant; émouvant|adjectif||B2|émotions|
+apenado|peiné; attristé|adjectif||C1|émotions|
+desbordado|débordé|adjectif||C1|émotions|
+tranquilizarse|se calmer|verbe||B2|émotions|
+cordillera|chaîne de montagnes|nom|la|B2|nature|
+cima|cime; sommet|nom|la|B2|nature|
+glaciar|glacier|nom|el|B2|nature|
+selva|jungle; forêt tropicale|nom|la|B2|nature|
+desierto|désert|nom|el|A2|nature|
+costa|côte|nom|la|B1|nature|
+isla|île|nom|la|A2|nature|
+bahía|baie|nom|la|B2|nature|
+cascada|cascade|nom|la|B2|nature|
+brote|pousse; foyer (épidémie)|nom|el|C1|nature|
+semilla|graine|nom|la|B2|nature|
+raíz|racine|nom|la|B2|nature|
+fauna|faune|nom|la|B2|nature|
+flora|flore|nom|la|B2|nature|
+destino|destination|nom|el|B1|voyages|
+alojarse|loger|verbe||B2|voyages|
+hostal|petit hôtel; pension|nom|el|B2|voyages|
+pensión completa|pension complète|nom|la|B2|voyages|
+media pensión|demi-pension|nom|la|B2|voyages|
+recepción|réception|nom|la|B2|voyages|
+llave|clé|nom|la|A2|voyages|
+reclamación|réclamation|nom|la|B2|voyages|
+cancelar|annuler|verbe||B1|voyages|
+reembolso|remboursement|nom|el|B2|voyages|
+mapa|carte (géographique)|nom|el|A2|voyages|
+monumento|monument|nom|el|B1|voyages|
+excursión|excursion|nom|la|B1|voyages|
+playa|plage|nom|la|A2|voyages|
+tren de alta velocidad|train à grande vitesse|nom|el|B2|transport|
+estación|gare; station|nom|la|A2|transport|
+vía|voie ferrée; voie|nom|la|B2|transport|
+billete de ida y vuelta|billet aller-retour|nom|el|B1|transport|
+abono|abonnement (transport)|nom|el|B2|transport|
+metro|métro|nom|el|A2|transport|
+parada|arrêt|nom|la|A2|transport|
+chófer|chauffeur|nom|el|B2|transport|
+conducir|conduire|verbe||A2|transport|manejar
+atropellar|renverser (un piéton)|verbe||C1|transport|
+aterrizar|atterrir|verbe||B1|transport|
+despegar|décoller|verbe||B1|transport|
+muelle|quai (de port)|nom|el|C1|transport|
+buque|navire|nom|el|C1|transport|
+programador|développeur; programmeur|nom|el|B2|technologie|
+algoritmo|algorithme|nom|el|C1|technologie|
+código|code|nom|el|B1|technologie|
+base de datos|base de données|nom|la|B2|technologie|
+servidor|serveur|nom|el|B2|technologie|
+dato|donnée|nom|el|B2|technologie|
+enlace|lien|nom|el|B2|technologie|
+pulsar|appuyer sur|verbe||B2|technologie|
+arrastrar|faire glisser; traîner|verbe||B2|technologie|
+borrar|effacer|verbe||B1|technologie|
+guardar|enregistrer; garder|verbe||A2|technologie|
+portátil|ordinateur portable|nom|el|B1|technologie|
+auriculares|écouteurs; casque|nom|los|B2|technologie|
+cámara|appareil photo; caméra|nom|la|A2|technologie|
+batería|batterie|nom|la|B1|technologie|
+desayuno|petit-déjeuner|nom|el|A2|alimentation|
+merienda|goûter|nom|la|B1|alimentation|
+cena|dîner|nom|la|A2|alimentation|
+tapa|tapa; amuse-bouche|nom|la|B1|alimentation|
+ración|portion|nom|la|B2|alimentation|
+cuchara|cuillère|nom|la|A2|alimentation|
+tenedor|fourchette|nom|el|A2|alimentation|
+cuchillo|couteau|nom|el|A2|alimentation|
+mantel|nappe|nom|el|B2|alimentation|
+propina|pourboire|nom|la|B1|alimentation|
+legumbres|légumineuses|nom|las|B2|alimentation|
+marisco|fruits de mer|nom|el|B2|alimentation|
+pimiento|poivron|nom|el|B1|alimentation|
+ajo|ail|nom|el|A2|alimentation|
+cebolla|oignon|nom|la|A2|alimentation|
+vinagre|vinaigre|nom|el|B2|alimentation|
+enfermedad|maladie|nom|la|B1|santé|
+enfermero|infirmier|nom|el|B1|santé|
+paciente|patient|nom|el/la|B1|santé|
+consulta|consultation; cabinet|nom|la|B2|santé|
+síntoma|symptôme|nom|el|B2|santé|
+diagnóstico|diagnostic|nom|el|B2|santé|
+tratamiento|traitement|nom|el|B2|santé|
+pomada|pommade|nom|la|B2|santé|
+inyección|piqûre; injection|nom|la|B2|santé|
+esguince|entorse|nom|el|C1|santé|
+fractura|fracture|nom|la|B2|santé|
+quemadura|brûlure|nom|la|B2|santé|
+dolor de cabeza|mal de tête|nom|el|A2|santé|
+piso|appartement; étage|nom|el|A2|maison|departamento
+casa|maison|nom|la|A2|maison|
+ascensor|ascenseur|nom|el|B1|maison|elevador
+balcón|balcon|nom|el|B1|maison|
+jardín|jardin|nom|el|A2|maison|
+sofá|canapé|nom|el|A2|maison|
+cama|lit|nom|la|A2|maison|
+armario|armoire; placard|nom|el|A2|maison|clóset
+cortina|rideau|nom|la|B1|maison|
+alfombra|tapis|nom|la|B2|maison|
+bañera|baignoire|nom|la|B2|maison|
+ducha|douche|nom|la|A2|maison|
+trastero|débarras; cave|nom|el|C1|maison|
+limpiar|nettoyer|verbe||A2|maison|
+libertad|liberté|nom|la|A2|société|
+igualdad|égalité|nom|la|B2|société|
+pobreza|pauvreté|nom|la|B2|société|
+riqueza|richesse|nom|la|B2|société|
+educación|éducation|nom|la|A2|société|
+escuela pública|école publique|nom|la|B2|société|
+voto|vote|nom|el|B1|société|
+votar|voter|verbe||B1|société|
+candidato|candidat|nom|el|B2|société|
+corrupción|corruption|nom|la|B2|société|
+seguridad|sécurité|nom|la|B1|société|
+costumbre|coutume; habitude|nom|la|B2|société|
+tradición|tradition|nom|la|B1|société|
+juventud|jeunesse|nom|la|B2|société|

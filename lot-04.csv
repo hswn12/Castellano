@@ -1,0 +1,176 @@
+es|fr|pos|g|lvl|cat|va
+jefe|chef; patron|nom|el|A2|business|
+compañero|collègue; camarade|nom|el|A2|business|
+empleado|employé|nom|el|A2|business|
+empleo|emploi|nom|el|B1|business|
+oficina|bureau (lieu)|nom|la|A2|business|
+cliente|client|nom|el/la|A2|business|
+contrato|contrat|nom|el|B1|business|
+entrevista|entretien|nom|la|B1|business|
+equipo|équipe; équipement|nom|el|A2|business|
+tarea|tâche|nom|la|B1|business|
+horario|horaire; emploi du temps|nom|el|A2|business|
+vacaciones|vacances; congés|nom|las|A2|business|
+baja|congé maladie; baisse|nom|la|B2|business|
+precio|prix|nom|el|A2|business|
+banco|banque; banc|nom|el|A2|business|
+dinero|argent|nom|el|A2|business|
+pagar|payer|verbe||A2|business|
+cuenta bancaria|compte bancaire|nom|la|B1|business|
+tarjeta de crédito|carte de crédit|nom|la|A2|business|
+efectivo|espèces; liquide|nom|el|B1|business|
+cambio|monnaie; change; changement|nom|el|A2|business|
+caro|cher|adjectif||A2|business|
+barato|bon marché|adjectif||A2|business|
+gastar|dépenser|verbe||A2|business|
+ofrecer|offrir; proposer|verbe||B1|business|
+formulario|formulaire|nom|el|B1|administration|
+documento|document|nom|el|A2|administration|
+pasaporte|passeport|nom|el|A2|administration|
+nacionalidad|nationalité|nom|la|B1|administration|
+fecha de nacimiento|date de naissance|nom|la|A2|administration|
+dirección|adresse; direction|nom|la|A2|administration|
+código postal|code postal|nom|el|A2|administration|
+solicitar|demander; solliciter|verbe||B2|administration|
+rechazar|refuser; rejeter|verbe||B2|administration|
+aprobar|approuver; réussir (un examen)|verbe||B2|administration|
+requisito|condition requise|nom|el|B2|administration|
+cola|queue; file d'attente|nom|la|B1|administration|fila
+correos|la poste|nom|los|B1|administration|
+carta|lettre; carte (menu)|nom|la|A2|administration|
+paquete|colis; paquet|nom|el|B1|administration|
+sobre|enveloppe|nom|el|B1|administration|
+feliz|heureux|adjectif||A2|émotions|
+contento|content|adjectif||A2|émotions|
+triste|triste|adjectif||A2|émotions|
+enfadado|fâché|adjectif||A2|émotions|
+cansado|fatigué|adjectif||A2|émotions|
+aburrido|ennuyé; ennuyeux|adjectif||A2|émotions|
+preocupado|inquiet|adjectif||B1|émotions|
+nervioso|nerveux|adjectif||A2|émotions|
+asustado|effrayé|adjectif||B1|émotions|
+sorprendido|surpris|adjectif||B1|émotions|
+avergonzado|honteux; gêné|adjectif||B2|émotions|
+divertido|amusant; drôle|adjectif||A2|émotions|
+echar de menos|manquer à; regretter l'absence de|locution||B1|émotions|extrañar
+tener ganas de|avoir envie de|locution||A2|émotions|
+árbol|arbre|nom|el|A2|nature|
+flor|fleur|nom|la|A2|nature|
+río|rivière; fleuve|nom|el|A2|nature|
+lago|lac|nom|el|A2|nature|
+mar|mer|nom|el/la|A2|nature|
+sol|soleil|nom|el|A2|nature|
+luna|lune|nom|la|A2|nature|
+estrella|étoile|nom|la|A2|nature|
+viento|vent|nom|el|A2|nature|
+lluvia|pluie|nom|la|A2|nature|
+nieve|neige|nom|la|A2|nature|
+animal|animal|nom|el|A2|nature|
+pájaro|oiseau|nom|el|A2|nature|
+perro|chien|nom|el|A2|nature|
+gato|chat|nom|el|A2|nature|
+hierba|herbe|nom|la|B1|nature|
+viaje|voyage|nom|el|A2|voyages|
+viajar|voyager|verbe||A2|voyages|
+maleta|valise|nom|la|A2|voyages|valija
+hotel|hôtel|nom|el|A2|voyages|
+habitación|chambre|nom|la|A2|voyages|
+aeropuerto|aéroport|nom|el|A2|voyages|
+avión|avion|nom|el|A2|voyages|
+turista|touriste|nom|el/la|A2|voyages|
+frontera|frontière|nom|la|B1|voyages|
+ciudad|ville|nom|la|A2|voyages|
+pueblo|village; peuple|nom|el|A2|voyages|
+extranjero|étranger|nom|el|B1|voyages|
+recuerdo|souvenir|nom|el|B1|voyages|
+salir|sortir; partir|verbe||A2|voyages|
+llegar|arriver|verbe||A2|voyages|
+autobús|autobus|nom|el|A2|transport|camión
+tren|train|nom|el|A2|transport|
+bicicleta|vélo|nom|la|A2|transport|
+moto|moto|nom|la|A2|transport|
+taxi|taxi|nom|el|A2|transport|
+barco|bateau|nom|el|A2|transport|
+calle|rue|nom|la|A2|transport|
+camino|chemin|nom|el|B1|transport|
+esquina|coin (de rue)|nom|la|B1|transport|
+acera|trottoir|nom|la|B2|transport|banqueta
+puente|pont|nom|el|B1|transport|
+coger|prendre (un transport); attraper|verbe||B1|transport|tomar
+internet|internet|nom|el|A2|technologie|
+página web|page web|nom|la|A2|technologie|
+mensaje|message|nom|el|A2|technologie|
+llamada|appel|nom|la|A2|technologie|
+llamar|appeler|verbe||A2|technologie|
+enviar|envoyer|verbe||A2|technologie|
+recibir|recevoir|verbe||A2|technologie|
+cargar|charger|verbe||B1|technologie|
+apagar|éteindre|verbe||A2|technologie|
+encender|allumer|verbe||A2|technologie|
+foto|photo|nom|la|A2|technologie|
+vídeo|vidéo|nom|el|A2|technologie|
+tableta|tablette|nom|la|B1|technologie|
+redes sociales|réseaux sociaux|nom|las|B1|technologie|
+pan|pain|nom|el|A2|alimentation|
+queso|fromage|nom|el|A2|alimentation|
+huevo|œuf|nom|el|A2|alimentation|
+leche|lait|nom|la|A2|alimentation|
+carne|viande|nom|la|A2|alimentation|
+pescado|poisson (cuisiné)|nom|el|A2|alimentation|
+pollo|poulet|nom|el|A2|alimentation|
+arroz|riz|nom|el|A2|alimentation|
+verdura|légume|nom|la|A2|alimentation|
+fruta|fruit|nom|la|A2|alimentation|
+manzana|pomme|nom|la|A2|alimentation|
+naranja|orange|nom|la|A2|alimentation|
+agua|eau|nom|el|A2|alimentation|
+vino|vin|nom|el|A2|alimentation|
+cerveza|bière|nom|la|A2|alimentation|
+sal|sel|nom|la|A2|alimentation|
+azúcar|sucre|nom|el/la|A2|alimentation|
+comer|manger|verbe||A2|alimentation|
+beber|boire|verbe||A2|alimentation|
+cabeza|tête|nom|la|A2|santé|
+mano|main|nom|la|A2|santé|
+pie|pied|nom|el|A2|santé|
+espalda|dos|nom|la|A2|santé|
+garganta|gorge|nom|la|B1|santé|
+estómago|estomac|nom|el|A2|santé|
+corazón|cœur|nom|el|A2|santé|
+doler|faire mal|verbe||A2|santé|
+dormir|dormir|verbe||A2|santé|
+descansar|se reposer|verbe||B1|santé|
+farmacia|pharmacie|nom|la|A2|santé|
+hospital|hôpital|nom|el|A2|santé|
+médico|médecin|nom|el|A2|santé|
+sano|sain|adjectif||B1|santé|
+enfermo|malade|adjectif||A2|santé|
+mesa|table|nom|la|A2|maison|
+silla|chaise|nom|la|A2|maison|
+puerta|porte|nom|la|A2|maison|
+ventana|fenêtre|nom|la|A2|maison|
+baño|salle de bain; toilettes|nom|el|A2|maison|
+vivir|vivre; habiter|verbe||A2|maison|
+barrio|quartier|nom|el|A2|maison|
+edificio|immeuble; bâtiment|nom|el|B1|maison|
+lámpara|lampe|nom|la|B1|maison|
+espejo|miroir|nom|el|B1|maison|
+cocinar|cuisiner|verbe||A2|maison|
+lavar|laver|verbe||A2|maison|
+barrer|balayer|verbe||B2|maison|
+basura|ordures; déchets|nom|la|B1|maison|
+familia|famille|nom|la|A2|société|
+amigo|ami|nom|el|A2|société|
+gente|gens|nom|la|A2|société|
+país|pays|nom|el|A2|société|
+lengua|langue|nom|la|A2|société|
+idioma|langue (idiome)|nom|el|B1|société|
+cultura|culture|nom|la|A2|société|
+fiesta|fête|nom|la|A2|société|
+escuela|école|nom|la|A2|société|
+universidad|université|nom|la|A2|société|
+noticia|nouvelle; information|nom|la|B1|société|
+periódico|journal|nom|el|B1|société|
+policía|police; policier|nom|la|A2|société|
+guerra|guerre|nom|la|B1|société|
+paz|paix|nom|la|B1|société|
