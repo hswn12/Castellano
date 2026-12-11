@@ -1,5 +1,5 @@
 // Incrémentez V à chaque changement de code pour forcer la mise à jour du cache.
-const V='es-v21',F=['./','index.html','style.css','app.js','vocab.json','manifest.webmanifest','madrid-180.png','madrid-192.png','madrid-512.png'];
+const V='es-v27',F=['./','index.html','style.css','app.js','vocab.json','manifest.webmanifest','madrid-180.png','madrid-192.png','madrid-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))));self.clients.claim()});
 // Cache d'abord (hors ligne), mise à jour en arrière-plan (visible au lancement suivant).
